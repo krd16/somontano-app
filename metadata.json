@@ -1,0 +1,5 @@
+{
+  "name": "Somontano App",
+  "description": "Aplicación de gestión industrial para el control de jaulas y reportes de incidencias.",
+  "requestFramePermissions": ["camera"]
+}
